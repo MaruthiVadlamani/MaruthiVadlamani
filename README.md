@@ -72,7 +72,7 @@ A full-stack application to organize internship applications, monitor progress, 
 
 ## 📫 Connect with Me
 
-- LinkedIn: *(Add your LinkedIn URL here)*
+- LinkedIn: www.linkedin.com/in/maruthi2007
 - GitHub: https://github.com/MaruthiVadlamani
 
 ---
