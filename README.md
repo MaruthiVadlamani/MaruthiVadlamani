@@ -1,80 +1,147 @@
 # Hi, I'm Sai Srinivasa Maruthi 👋
 
-I'm an Artificial Intelligence student at Mahindra University with a passion for software engineering, AI, and full-stack development.
+I'm a **B.Tech Artificial Intelligence student at Mahindra University** passionate about software engineering, AI, and building production-ready full-stack applications.
 
-I enjoy building practical applications that solve real-world problems and am currently focused on strengthening my software engineering skills through hands-on projects while preparing for software engineering internships.
-
----
-
-## 🚀 Featured Projects
-
-### ApplyWise AI
-An AI-powered resume analysis platform built with React, FastAPI, PostgreSQL, and OpenRouter.
-
-**Features**
-- AI resume analysis
-- ATS score
-- Resume match score
-- Missing skills detection
-- Learning roadmap
-- Interview questions
-- JWT authentication
-
-🔗 https://github.com/MaruthiVadlamani/applywise-ai
+I enjoy designing scalable backend systems, developing modern user interfaces, integrating AI into real-world applications, and deploying complete products from idea to production.
 
 ---
 
-### Internship Tracker
-A full-stack application to organize internship applications, monitor progress, and manage the job search.
+# 🚀 Featured Projects
 
-🔗 https://github.com/MaruthiVadlamani/internship-tracker
+## 🔹 ApplyWise AI
+
+An AI-powered resume analysis platform that helps job seekers improve their resumes using Large Language Models.
+
+### Features
+
+- AI Resume Analysis
+- ATS Compatibility Score
+- Resume Match Score
+- Missing Skills Detection
+- Personalized Recommendations
+- Learning Roadmap
+- AI Interview Questions
+- AI Cover Letter Generation
+- Resume Management
+- Job Description Management
+- Saved Jobs
+- Analytics Dashboard
+- JWT Authentication
+
+### Tech Stack
+
+React • TypeScript • FastAPI • PostgreSQL • SQLAlchemy • Tailwind CSS • JWT • OpenRouter AI • Vercel • Render
+
+🔗 **Repository**
+
+https://github.com/MaruthiVadlamani/applywise-ai
+
+🌐 **Live Demo**
+
+https://applywise-ai-rust.vercel.app
 
 ---
 
-## 💻 Tech Stack
+## 🔹 Internship Tracker
 
-**Languages**
+A full-stack internship management platform for tracking applications throughout the job search process.
+
+### Features
+
+- Internship CRUD
+- Search & Filters
+- Status Tracking
+- Dashboard Analytics
+- PostgreSQL Database
+- Responsive UI
+
+### Tech Stack
+
+React • FastAPI • PostgreSQL • SQLAlchemy • Railway • Vercel
+
+---
+
+# 💻 Tech Stack
+
+## Languages
+
 - Python
 - TypeScript
 - JavaScript
-- C
 - SQL
+- C
 
-**Frontend**
+## Frontend
+
 - React
 - Vite
 - Tailwind CSS
 - shadcn/ui
+- TanStack Query
+- Axios
 
-**Backend**
+## Backend
+
 - FastAPI
 - SQLAlchemy
 - PostgreSQL
+- Alembic
 - JWT Authentication
+- REST APIs
 
-**Tools**
+## AI
+
+- OpenRouter
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+
+## Tools
+
 - Git
 - GitHub
-- VS Code
+- Docker
 - Postman
+- VS Code
+- Vercel
+- Render
+- Railway
+- Neon PostgreSQL
 
 ---
 
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
-- System Design
 - Data Structures & Algorithms
-- Backend Development
-- AI Applications
-- Cloud Deployment
+- System Design
+- Advanced FastAPI
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- AI Application Development
+- Production Software Engineering
 
 ---
 
-## 📫 Connect with Me
+# 🎯 2026 Goals
 
-- LinkedIn: www.linkedin.com/in/maruthi2007
-- GitHub: https://github.com/MaruthiVadlamani
+- Build production-quality full-stack applications
+- Master backend engineering
+- Learn system design fundamentals
+- Contribute to open source
+- Secure a Software Engineering / AI Internship
 
 ---
 
-Thanks for stopping by!
+# 📫 Connect With Me
+
+### LinkedIn
+
+https://www.linkedin.com/in/maruthi2007
+
+### GitHub
+
+https://github.com/MaruthiVadlamani
+
+---
+
+⭐ Thanks for visiting my profile!
