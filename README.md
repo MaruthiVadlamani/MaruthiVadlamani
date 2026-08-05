@@ -63,6 +63,10 @@ React • FastAPI • PostgreSQL • SQLAlchemy • Railway • Vercel
 
 # 💻 Tech Stack
 
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,tailwind,fastapi,postgres,docker,git,github,vscode,postman&theme=dark"/>
+</p>
+
 ## Languages
 
 - Python
@@ -145,3 +149,33 @@ https://github.com/MaruthiVadlamani
 ---
 
 ⭐ Thanks for visiting my profile!
+
+
+---
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=MaruthiVadlamani&show_icons=true&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=MaruthiVadlamani&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=MaruthiVadlamani&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+# 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=MaruthiVadlamani&theme=tokyonight&no-frame=true&row=1)
+
+---
+
+![](https://komarev.com/ghpvc/?username=MaruthiVadlamani&color=blue)
+
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/maruthi2007)
+
+[![Portfolio](https://img.shields.io/badge/ApplyWise_AI-Live-success?style=for-the-badge)](https://applywise-ai-rust.vercel.app)
+
+
